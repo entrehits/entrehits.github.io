@@ -14518,5 +14518,137 @@
         }
       ]
     }
+  },
+  {
+    "id": "2026-47",
+    "year": 2026,
+    "number": 47,
+    "date": "2026-12-06",
+    "charts": {
+      "national": [
+        {
+          "rank": 1,
+          "songId": "mediovampiro-ebd6d6fdcc",
+          "movement": 0,
+          "weeks": 13
+        },
+        {
+          "rank": 2,
+          "songId": "ellayyo-6a6e06ef55",
+          "movement": 1,
+          "weeks": 9
+        },
+        {
+          "rank": 3,
+          "songId": "lafoto-c14b337b7e",
+          "movement": -1,
+          "weeks": 11
+        },
+        {
+          "rank": 4,
+          "songId": "dejavu-8436600054",
+          "movement": 1,
+          "weeks": 7
+        },
+        {
+          "rank": 5,
+          "songId": "semana-efe358e57d",
+          "movement": -1,
+          "weeks": 9
+        },
+        {
+          "rank": 6,
+          "songId": "songo-1a45bc827e",
+          "movement": 0,
+          "weeks": 6
+        },
+        {
+          "rank": 7,
+          "songId": "aymamita-d18d3c9bf0",
+          "movement": 0,
+          "weeks": 4
+        },
+        {
+          "rank": 8,
+          "songId": "hechizo-2e61baa57d",
+          "movement": 1,
+          "weeks": 2
+        },
+        {
+          "rank": 9,
+          "songId": "nosoy-66648adc56",
+          "movement": 1,
+          "weeks": 2
+        },
+        {
+          "rank": 10,
+          "songId": "mikaela-d705860dec",
+          "movement": -2,
+          "weeks": 15
+        }
+      ],
+      "international": [
+        {
+          "rank": 1,
+          "songId": "sorrypapi-02df82987d",
+          "movement": 1,
+          "weeks": 13
+        },
+        {
+          "rank": 2,
+          "songId": "efectossecundarios-be86986c97",
+          "movement": -1,
+          "weeks": 17
+        },
+        {
+          "rank": 3,
+          "songId": "agua-e0ecdd0b8c",
+          "movement": 0,
+          "weeks": 9
+        },
+        {
+          "rank": 4,
+          "songId": "forumylova-569530b108",
+          "movement": 0,
+          "weeks": 7
+        },
+        {
+          "rank": 5,
+          "songId": "aircha-ad5b80503d",
+          "movement": 1,
+          "weeks": 6
+        },
+        {
+          "rank": 6,
+          "songId": "elavion-63b0555e8e",
+          "movement": -1,
+          "weeks": 11
+        },
+        {
+          "rank": 7,
+          "songId": "elegisteperderme-84d52bb05b",
+          "movement": 1,
+          "weeks": 4
+        },
+        {
+          "rank": 8,
+          "songId": "pabailar-2a4d5a0eef",
+          "movement": 1,
+          "weeks": 2
+        },
+        {
+          "rank": 9,
+          "songId": "oohlakalakala-67743833b2",
+          "movement": 1,
+          "weeks": 2
+        },
+        {
+          "rank": 10,
+          "songId": "basspersuades-05f3d5a92f",
+          "movement": -3,
+          "weeks": 9
+        }
+      ]
+    }
   }
 ]
