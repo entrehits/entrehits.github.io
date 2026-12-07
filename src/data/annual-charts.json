@@ -346,5 +346,179 @@
         "songId": "novolvere-e0a0da09f5"
       }
     ]
+  },
+  {
+    "id": "2026-international",
+    "year": 2026,
+    "category": "international",
+    "entries": [
+      {
+        "rank": 1,
+        "songId": "bzrpmusicsessionsvol66-8732f5859a"
+      },
+      {
+        "rank": 2,
+        "songId": "efectossecundarios-be86986c97"
+      },
+      {
+        "rank": 3,
+        "songId": "lovepatinohay-1c6dfaf245"
+      },
+      {
+        "rank": 4,
+        "songId": "algotu-79819abf32"
+      },
+      {
+        "rank": 5,
+        "songId": "sorrypapi-02df82987d"
+      },
+      {
+        "rank": 6,
+        "songId": "cambiare-d875320356"
+      },
+      {
+        "rank": 7,
+        "songId": "patitoa3-d542f2e175"
+      },
+      {
+        "rank": 8,
+        "songId": "unica-2c69f9590f"
+      },
+      {
+        "rank": 9,
+        "songId": "besitoenlafrente-6e3478d6f1"
+      },
+      {
+        "rank": 10,
+        "songId": "savemetonight-57c69ff712"
+      },
+      {
+        "rank": 11,
+        "songId": "antesqueeltiemposevaya-581f5f1a29"
+      },
+      {
+        "rank": 12,
+        "songId": "bringyourlove-3e36d7d001"
+      },
+      {
+        "rank": 13,
+        "songId": "agua-e0ecdd0b8c"
+      },
+      {
+        "rank": 14,
+        "songId": "asi-e5c7638841"
+      },
+      {
+        "rank": 15,
+        "songId": "tehacenfaltados-39cb9c7329"
+      },
+      {
+        "rank": 16,
+        "songId": "daidai-bce248570a"
+      },
+      {
+        "rank": 17,
+        "songId": "enemigos-2ec35ea6eb"
+      },
+      {
+        "rank": 18,
+        "songId": "thefateofophelia-5a1b58dd4e"
+      },
+      {
+        "rank": 19,
+        "songId": "comenzardenuevo-112540cc75"
+      },
+      {
+        "rank": 20,
+        "songId": "mirameahora-3075c509d1"
+      }
+    ]
+  },
+  {
+    "id": "2026-national",
+    "year": 2026,
+    "category": "national",
+    "entries": [
+      {
+        "rank": 1,
+        "songId": "nadiecomotu-5461ce5be2"
+      },
+      {
+        "rank": 2,
+        "songId": "mediovampiro-ebd6d6fdcc"
+      },
+      {
+        "rank": 3,
+        "songId": "magia-0cfd9bf9b7"
+      },
+      {
+        "rank": 4,
+        "songId": "comonadie-cc168e1b76"
+      },
+      {
+        "rank": 5,
+        "songId": "elchiquitico-b9b4ac9465"
+      },
+      {
+        "rank": 6,
+        "songId": "unacosita-458b24d76d"
+      },
+      {
+        "rank": 7,
+        "songId": "cualquierasalsaversion-35bbdc0b45"
+      },
+      {
+        "rank": 8,
+        "songId": "farandula-cf2bfc3eb2"
+      },
+      {
+        "rank": 9,
+        "songId": "tutienesalgo-f736eae719"
+      },
+      {
+        "rank": 10,
+        "songId": "mikaela-d705860dec"
+      },
+      {
+        "rank": 11,
+        "songId": "nohepodidoolvidarte-8a65d99de0"
+      },
+      {
+        "rank": 12,
+        "songId": "eldoctorado-76d58b8d11"
+      },
+      {
+        "rank": 13,
+        "songId": "lafoto-c14b337b7e"
+      },
+      {
+        "rank": 14,
+        "songId": "ellayyo-6a6e06ef55"
+      },
+      {
+        "rank": 15,
+        "songId": "meequivoquecontigo-c185e06ee0"
+      },
+      {
+        "rank": 16,
+        "songId": "chaochaito-d8bf7e7644"
+      },
+      {
+        "rank": 17,
+        "songId": "esebesito-43c3ba862c"
+      },
+      {
+        "rank": 18,
+        "songId": "dejavu-8436600054"
+      },
+      {
+        "rank": 19,
+        "songId": "sinti-b5cf6d0f05"
+      },
+      {
+        "rank": 20,
+        "songId": "sinofueraporti-650a0054d2"
+      }
+    ]
   }
 ]
