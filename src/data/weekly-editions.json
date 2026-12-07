@@ -14914,5 +14914,137 @@
         }
       ]
     }
+  },
+  {
+    "id": "2026-50",
+    "year": 2026,
+    "number": 50,
+    "date": "2026-12-27",
+    "charts": {
+      "national": [
+        {
+          "rank": 1,
+          "songId": "dejavu-8436600054",
+          "movement": 1,
+          "weeks": 10
+        },
+        {
+          "rank": 2,
+          "songId": "ellayyo-6a6e06ef55",
+          "movement": -1,
+          "weeks": 12
+        },
+        {
+          "rank": 3,
+          "songId": "songo-1a45bc827e",
+          "movement": 1,
+          "weeks": 9
+        },
+        {
+          "rank": 4,
+          "songId": "hechizo-2e61baa57d",
+          "movement": 3,
+          "weeks": 5
+        },
+        {
+          "rank": 5,
+          "songId": "mediovampiro-ebd6d6fdcc",
+          "movement": -2,
+          "weeks": 16
+        },
+        {
+          "rank": 6,
+          "songId": "nosoy-66648adc56",
+          "movement": 2,
+          "weeks": 5
+        },
+        {
+          "rank": 7,
+          "songId": "volveramar-505f370e67",
+          "movement": 2,
+          "weeks": 3
+        },
+        {
+          "rank": 8,
+          "songId": "lafoto-c14b337b7e",
+          "movement": -3,
+          "weeks": 14
+        },
+        {
+          "rank": 9,
+          "songId": "amigos-a9c560580b",
+          "movement": "N",
+          "weeks": 1
+        },
+        {
+          "rank": 10,
+          "songId": "mejorsola-fe343de862",
+          "movement": "N",
+          "weeks": 1
+        }
+      ],
+      "international": [
+        {
+          "rank": 1,
+          "songId": "agua-e0ecdd0b8c",
+          "movement": 1,
+          "weeks": 12
+        },
+        {
+          "rank": 2,
+          "songId": "sorrypapi-02df82987d",
+          "movement": -1,
+          "weeks": 16
+        },
+        {
+          "rank": 3,
+          "songId": "forumylova-569530b108",
+          "movement": 0,
+          "weeks": 10
+        },
+        {
+          "rank": 4,
+          "songId": "elegisteperderme-84d52bb05b",
+          "movement": 0,
+          "weeks": 7
+        },
+        {
+          "rank": 5,
+          "songId": "pabailar-2a4d5a0eef",
+          "movement": 1,
+          "weeks": 5
+        },
+        {
+          "rank": 6,
+          "songId": "oohlakalakala-67743833b2",
+          "movement": 1,
+          "weeks": 5
+        },
+        {
+          "rank": 7,
+          "songId": "elarbol-1ed4033123",
+          "movement": 1,
+          "weeks": 3
+        },
+        {
+          "rank": 8,
+          "songId": "mrknowitall-731512eed1",
+          "movement": 1,
+          "weeks": 3
+        },
+        {
+          "rank": 9,
+          "songId": "botz-b2651d9b97",
+          "movement": "N",
+          "weeks": 1
+        },
+        {
+          "rank": 10,
+          "songId": "hayamores-41e829b0fa",
+          "movement": "N",
+          "weeks": 1
+        }
+      ]
+    }
   }
 ]

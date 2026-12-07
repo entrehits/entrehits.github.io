@@ -165,6 +165,21 @@
     "youtube": "https://www.youtube.com/watch?v=55n93nKRM2A"
   },
   {
+    "id": "amigos-a9c560580b",
+    "sourceTitle": "Amigos",
+    "baseTitle": "Amigos",
+    "title": "Amigos",
+    "language": "es",
+    "primaryArtists": [
+      "Divan",
+      "Lenier"
+    ],
+    "authors": [
+      "Iván Sotelo Soto"
+    ],
+    "youtube": "https://www.youtube.com/watch?v=sbQtfvRf3Hw"
+  },
+  {
     "id": "amorbonito-6a6df413a4",
     "sourceTitle": "Amor Bonito",
     "baseTitle": "Amor bonito",
@@ -448,6 +463,21 @@
       "Ramón Luis Ayala Rodríguez"
     ],
     "youtube": "https://www.youtube.com/watch?v=6OQpVBnBU2I"
+  },
+  {
+    "id": "botz-b2651d9b97",
+    "sourceTitle": "BOTZ",
+    "baseTitle": "Botz",
+    "title": "Botz",
+    "language": "es",
+    "primaryArtists": [
+      "Daddy Yankee"
+    ],
+    "authors": [
+      "Daddy Yankee",
+      "Kevyn Mauricio Cruz Moreno"
+    ],
+    "youtube": "https://www.youtube.com/watch?v=ZfdwnCz-kiA"
   },
   {
     "id": "bringyourlove-3e36d7d001",
@@ -1630,6 +1660,23 @@
     "youtube": "https://www.youtube.com/watch?v=3BVHzsglnto"
   },
   {
+    "id": "hayamores-41e829b0fa",
+    "sourceTitle": "Hay Amores",
+    "baseTitle": "Hay amores",
+    "title": "Hay amores",
+    "language": "es",
+    "primaryArtists": [
+      "Silvestre Dangond"
+    ],
+    "authors": [
+      "Silvestre Dangond",
+      "Andrés Castro",
+      "Andrés Torres",
+      "Mauricio Rengifo"
+    ],
+    "youtube": "https://www.youtube.com/watch?v=WAD3jFlRLsU"
+  },
+  {
     "id": "hechizo-2e61baa57d",
     "sourceTitle": "Hechizo",
     "baseTitle": "Hechizo",
@@ -2119,6 +2166,21 @@
       "Dayron Curbelo Diaz"
     ],
     "youtube": "https://www.youtube.com/watch?v=hM-RYR8zCtg"
+  },
+  {
+    "id": "mejorsola-fe343de862",
+    "sourceTitle": "Mejor Sola",
+    "baseTitle": "Mejor sola",
+    "title": "Mejor sola",
+    "language": "es",
+    "primaryArtists": [
+      "Jacob Forever"
+    ],
+    "authors": [
+      "Yosdany Jacob Carmenates",
+      "Milton J Restituyo"
+    ],
+    "youtube": "https://www.youtube.com/watch?v=E8lOHFIE3Vg"
   },
   {
     "id": "memuevo-81b30013f0",
