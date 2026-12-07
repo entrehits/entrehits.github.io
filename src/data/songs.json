@@ -1150,6 +1150,23 @@
     "youtube": "https://www.youtube.com/watch?v=CEsip93GxdA"
   },
   {
+    "id": "elarbol-1ed4033123",
+    "sourceTitle": "El Árbol",
+    "baseTitle": "El árbol",
+    "title": "El árbol",
+    "language": "es",
+    "primaryArtists": [
+      "Camilo"
+    ],
+    "authors": [
+      "Camilo Echeverry",
+      "Rafa Arcaute",
+      "Sara Schell",
+      "Nate Campany"
+    ],
+    "youtube": "https://www.youtube.com/watch?v=TIc1EnW0l-c"
+  },
+  {
     "id": "elavion-63b0555e8e",
     "sourceTitle": "El Avión",
     "baseTitle": "El avión",
@@ -2245,6 +2262,24 @@
       "Yulien Oviedo Sánchez"
     ],
     "youtube": "https://www.youtube.com/watch?v=1LVoABM4jic"
+  },
+  {
+    "id": "mrknowitall-731512eed1",
+    "sourceTitle": "Mr. Know It All",
+    "baseTitle": "Mr. Know It All",
+    "title": "Mr. Know It All",
+    "language": "en",
+    "primaryArtists": [
+      "Teddy Swims"
+    ],
+    "authors": [
+      "Alexander Izquierdo",
+      "Ed Drewett",
+      "Jaten Collin Dimsdale",
+      "Joshua Coleman",
+      "Julian Bunetta"
+    ],
+    "youtube": "https://www.youtube.com/watch?v=KllnaNOxe0I"
   },
   {
     "id": "muertofritoyderretido-2b8c5876c2",
@@ -3602,6 +3637,20 @@
       "Pablo Mejía Bermúdez"
     ],
     "youtube": "https://www.youtube.com/watch?v=yTLWGt4e6Hw"
+  },
+  {
+    "id": "volveramar-505f370e67",
+    "sourceTitle": "Volver a Amar",
+    "baseTitle": "Volver a amar",
+    "title": "Volver a amar",
+    "language": "es",
+    "primaryArtists": [
+      "Manolito y su Trabuco"
+    ],
+    "authors": [
+      "Kike Santander"
+    ],
+    "youtube": "https://www.youtube.com/watch?v=8PA-L4IVfEE"
   },
   {
     "id": "voyami-b10b5a2806",
